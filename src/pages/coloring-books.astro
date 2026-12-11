@@ -1,0 +1,66 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import Button from "../components/Button.astro";
+import enchanted from "../assets/enchanted.png";
+import mermaids from "../assets/mermaids.png";
+import cozy from "../assets/cozy-christmas.png";
+import aaa from "../assets/available_at_amazon_en_vertical.png";
+---
+
+<Layout
+	title="Coloring Books"
+	description="Explore our collection of coloring books designed to spark creativity and provide hours of entertainment."
+>
+	<main class="mx-48 text-center">
+		<section class="flex flex-col items-center justify-center mb-24">
+			<article class="flex flex-col justify-center items-center mb-16">
+				<h2 class="text-center text-text">Coloring Books</h2>
+				<p class="text-center px-16 mb-4!">
+					Our coloring books are designed to spark creativity and provide hours
+					of entertainment for children and adults alike.
+				</p>
+				<Image
+					class="mb-8"
+					src={aaa}
+					alt="Available at Amazon"
+					width={150}
+					densities={[1.5, 2]}
+				/>
+				<div class="flex gap-8 text-left mb-16 justify-center items-baseline">
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							src={enchanted}
+							alt="Enchanted Coloring Book"
+							width={175}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0F6DT5HV8" flex="col" showLockup={false} />
+					</div>
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							src={mermaids}
+							alt="Mermaids Coloring Book"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0H6RKV1HK" flex="col" showLockup={false} />
+					</div>
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							src={cozy}
+							alt="Cozy Christmas Coloring Book"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0HT6MN73K" flex="col" showLockup={false} />
+					</div>
+				</div>
+			</article>
+		</section>
+		<section></section>
+	</main>
+</Layout>

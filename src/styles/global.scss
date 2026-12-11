@@ -38,16 +38,16 @@ h3 {
 }
 
 h1 {
-	font-size: 2.5rem;
+	font-size: 2rem;
 }
 
 h2 {
-	font-size: 2rem;
+	font-size: 1.8rem;
 	margin-bottom: 1rem;
 }
 
 h3 {
-	font-size: 1.75rem;
+	font-size: 1.5rem;
 	line-height: 1;
 	margin-bottom: 1rem;
 
@@ -61,12 +61,12 @@ h3 {
 }
 
 p {
-	font-size: 1.2rem;
+	font-size: 1.125rem;
 	font-weight: 300;
-	margin-bottom: 1rem;
+	margin-bottom: 2rem;
 
 	@media (min-width: 1024px) {
-		font-size: 1.5rem;;
+		font-size: 1rem;;
 	}
 }
 
@@ -164,23 +164,6 @@ dt {
 	margin: 0 auto;
 }
 
-footer {
-	background: v.$color-black;
-	color: v.$color-text-reverse;
-	margin-top: auto;
-	padding: 1rem;
-	bottom: 0;
-	width: 100%
-}
-
 footer p {
-	display: flex;
-	flex-wrap: wrap;
-	font-size: .75rem;
-	justify-content: center;
-}
-
-footer a {
-	color: v.$color-text-reverse;
-	display: block;
+	font-size: 0.75rem;
 }

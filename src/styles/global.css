@@ -2,6 +2,14 @@
 
 @theme {
     --color-brand1: #7A90F1;
+    --color-brand1-dark: #5A70D1;
+    --color-brand1-darker: #3A50B1;
+    --color-brand1-light: #9AAEF7;
+    --color-brand1-lighter: #BACCFB;
     --color-brand2: #5FAF58;
+    --color-brand2-dark: #4A8B4A;
+    --color-brand2-darker: #264623;
     --color-brand3: #F0827C;
+    --color-text: #333333;
+    --color-text-reverse: #FFFFFF;
 }

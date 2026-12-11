@@ -1,0 +1,97 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import Button from "../components/Button.astro";
+import sudoku1 from "../assets/sudoku1.png";
+import sudoku2 from "../assets/sudoku2.png";
+import sudoku2027a from "../assets/sudoku2027-1.png";
+import sudoku2027b from "../assets/sudoku2027-2.png";
+import sudoku2027c from "../assets/sudoku2027-3.png";
+import aaa from "../assets/available_at_amazon_en_vertical.png";
+---
+
+<Layout
+	title="Puzzle Books"
+	description="Explore our collection of puzzle books designed to challenge your mind and provide hours of entertainment."
+>
+	<main class="mx-48 text-center">
+		<section class="flex flex-col items-center justify-center mb-24">
+			<article class="flex flex-col justify-center items-center mb-12">
+				<h2 class="text-center text-text">Puzzle Books</h2>
+				<p class="text-center px-16 mb-4!">
+					Our puzzle books are designed to engage your mind and provide hours of
+					entertainment.
+				</p>
+				<Image
+					src={aaa}
+					alt="Available at Amazon"
+					width={150}
+					densities={[1.5, 2]}
+				/>
+			</article>
+			<article>
+				<h3 class="text-center text-text uppercase">Sudoku</h3>
+				<h4 class="text-center text-text underline mb-8">
+					2026 Sudoku Puzzle Books
+				</h4>
+				<div class="flex gap-8 text-left mb-16 justify-center items-center">
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							src={sudoku1}
+							alt="Sudoku Puzzle Easy Medium 2026"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0GVB5L6QK" flex="col" showLockup={false} />
+					</div>
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							src={sudoku2}
+							alt="Sudoku Puzzle Medium Hard 2026"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0GVJ9758R" flex="col" showLockup={false} />
+					</div>
+				</div>
+				<h4 class="text-center text-text underline mb-8">
+					2027 Sudoku Puzzle Books
+				</h4>
+				<div class="flex gap-8 text-left mb-16">
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 border border-black mb-8"
+							src={sudoku2027a}
+							alt="Sudoku 2027 Puzzle Book Volume 1"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0HRQLRPR7" flex="col" showLockup={false} />
+					</div>
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 border border-black mb-8"
+							src={sudoku2027b}
+							alt="Sudoku 2027 Puzzle Book 2"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0HRQYJS13" flex="col" showLockup={false} />
+					</div>
+					<div class="flex flex-col">
+						<Image
+							class="self-start shrink-0 mx-auto shadow-xl/30 border border-black mb-8"
+							src={sudoku2027c}
+							alt="Sudoku 2027 Puzzle Book 3"
+							width={150}
+							densities={[1.5, 2]}
+						/>
+						<Button asin="B0HRTWBJL9" flex="col" showLockup={false} />
+					</div>
+				</div>
+			</article>
+		</section>
+	</main>
+</Layout>

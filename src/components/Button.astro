@@ -1,0 +1,63 @@
+---
+import { Image } from "astro:assets";
+import aaa from "../assets/available_at_amazon_en_vertical.png";
+
+interface Props {
+	asin?: string;
+	href?: string;
+	justify?: "start" | "end" | "center";
+	domain?: string;
+	flex?: "row" | "col";
+	tag?: string;
+	showLockup?: boolean;
+}
+
+const {
+	asin,
+	href,
+	justify = "start",
+	domain = "amazon.com",
+	flex = "row",
+	tag,
+	showLockup = true,
+} = Astro.props;
+
+const justifyClasses = {
+	start: "justify-start",
+	end: "justify-end",
+	center: "justify-center",
+};
+
+const flexClasses = {
+	row: "flex-row",
+	col: "flex-col",
+};
+
+// Construct URL: prioritize ASIN if provided, otherwise use href
+let resolvedUrl = href;
+
+if (asin) {
+	const baseUrl = `https://www.${domain}/dp/${asin.trim()}`;
+	resolvedUrl = tag ? `${baseUrl}?tag=${encodeURIComponent(tag)}` : baseUrl;
+}
+---
+
+<div
+	class:list={[
+		"flex gap-8 items-center",
+		justifyClasses[justify],
+		flexClasses[flex],
+	]}
+>
+	<a
+		href={resolvedUrl}
+		target="_blank"
+		rel="nofollow sponsored noopener noreferrer"
+		class:list={[
+			"bg-brand2 hover:bg-brand2-dark h-8 inline-flex items-center justify-center gap-2 border px-5 py-0.5 text-[0.95rem] font-semibold leading-tight text-text-reverse! no-underline shadow-[0_2px_5px_rgba(213,217,217,0.5)] transition duration-150 ease-in-out active:translate-y-px focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-[#007185]",
+		]}
+	>
+		SHOP NOW
+	</a>
+	{showLockup && <Image src={aaa} alt="Available at Amazon" class="w-22.5" />}
+</div>

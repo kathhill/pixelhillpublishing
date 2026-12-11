@@ -1,171 +1,114 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import { Image } from "astro:assets";
-import logo from "../assets/pixel-hill-publishing-logo-reverse.svg";
-import { Icon } from "astro-icon/components";
-import Card from "../components/Card.astro";
+import cryptograms from "../assets/cryptogram-puzzles-for-seniors.png";
+import wordsearch from "../assets/word-search-seniors.png";
+import goodearth from "../assets/good-earth.png";
+import cozy from "../assets/cozy-christmas.png";
+import sudoku1 from "../assets/sudoku2027-1.png";
+import sudoku2 from "../assets/sudoku2027-2.png";
+import sudoku3 from "../assets/sudoku2027-3.png";
+import Button from "../components/Button.astro";
 ---
 
 <Layout
 	title="Pixel Hill Publishing"
 	description="Independent publisher specializing in low and medium content books."
 >
-	<main>
-		<section class="hero flex flex-col items-center justify-center" id="intro">
-			<div class="viewport-header basis-[90vh]">
-				<Image class="logo" src={logo} alt="Pixel Hill Publishing logo" />
-			</div>
-
-			<div class="arrow-down text-white basis-[10vh]">
-				<Icon
-					name="simple-line-icons:arrow-down-circle"
-					size="4rem"
-					class="text-white animate-bounce"
-				/>
-			</div>
+	<main class="mx-48 text-center">
+		<section
+			class="flex flex-col items-center justify-center mb-24 relative"
+			id="intro"
+		>
+			<article>
+				<h2 class="text-center text-text">New Releases</h2>
+				<div class="flex gap-8 text-left mb-16">
+					<Image
+						class="self-start shrink-0 rotate-[-8deg] mx-auto shadow-xl/30 border border-black"
+						src={cozy}
+						alt="Cute & Cozy Christmas Countdown"
+						width={150}
+						densities={[1.5, 2]}
+					/>
+					<div class="flex flex-col gap-4">
+						<p class="mb-0!">
+							Unplug from the December rush with Cute & Cozy Christmas
+							Countdown. Designed with bold, thick lines and heartwarming
+							seasonal scenes, this screen-free daily tradition brings creative
+							calm and festive cheer to kids, families, and adults alike.
+						</p>
+						<Button href="https://www.amazon.com/dp/B0HT6MN73K" justify="end" />
+					</div>
+				</div>
+				<div class="flex text-left gap-8">
+					<div class="flex flex-col gap-4">
+						<p class="mb-0!">
+							Our latest Sudoku puzzle books, available in large print, are the
+							perfect way to challenge your mind and keep your brain sharp. Get
+							your copy today!
+						</p>
+						<Button
+							href="https://www.amazon.com/dp/B0HRQQKHDH?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk"
+						/>
+					</div>
+					<Image
+						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+						src={sudoku1}
+						alt="Sudoku Large Print Puzzle Book 2027 Volume 1"
+						width={100}
+						densities={[1.5, 2]}
+					/>
+					<Image
+						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+						src={sudoku2}
+						alt="Sudoku Large Print Puzzle Book 2027 Volume 2"
+						width={100}
+						densities={[1.5, 2]}
+					/>
+					<Image
+						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+						src={sudoku3}
+						alt="Sudoku Large Print Puzzle Book 2027 Volume 3"
+						width={100}
+						densities={[1.5, 2]}
+					/>
+				</div>
+			</article>
 		</section>
-		<section class="bg-brand1 p-8 h-screen">
-			<h2 class="text-center">Out Now</h2>
-			<ul class="flex flex-wrap md:flex-nowrap gap-4 justify-center">
-				<Card
-					href=""
-					title="Enchanted Fantasies Coloring Book"
-					imagePath="/src/assets/enchanted.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Sudoku Large Print Easy-to-Medium"
-					imagePath="/src/assets/sudoku1.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Sudoku Large Print Medium-to-Hard"
-					imagePath="/src/assets/sudoku2.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Mermaids Coloring Book"
-					imagePath="/src/assets/mermaids.png"
-					altText=""
-				/>
-			</ul>
-		</section>
-		<section class="bg-brand2 p-8 h-screen">
-			<h2 class="text-center">Coming Soon...</h2>
-			<ul class="flex flex-wrap md:flex-nowrap gap-4 justify-center">
-				<Card
-					href=""
-					title="Little Dragons Coloring Book"
-					imagePath="/src/assets/little-dragons-placeholder.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Birds Coloring Book"
-					imagePath="/src/assets/birds-placeholder.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Horses Coloring Book"
-					imagePath="/src/assets/horses-placeholder.png"
-					altText=""
-				/>
-				<Card
-					href=""
-					title="Big Book of Animals Coloring Book"
-					imagePath="/src/assets/bbanimals-placeholder.png"
-					altText=""
-				/>
-			</ul>
+		<section class="flex flex-col items-center justify-center mb-24">
+			<article>
+				<h2 class="text-center text-text">Coming in January 2027</h2>
+				<div class="flex gap-8 text-left mb-16">
+					<Image
+						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						src={wordsearch}
+						alt="Jumbo Word Search for Seniors"
+						width={150}
+						densities={[1.5, 2]}
+					/>
+					<Image
+						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						src={cryptograms}
+						alt="Cryptogram Puzzles for Seniors"
+						width={150}
+						densities={[1.5, 2]}
+					/>
+					<Image
+						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						src={goodearth}
+						alt="The Good Earth (Illustrated)"
+						width={100}
+						densities={[1.5, 2]}
+					/>
+				</div>
+			</article>
 		</section>
 
 		<style lang="scss">
-			@keyframes fadeIn {
-				from {
-					opacity: 0;
-				}
-				to {
-					opacity: 1;
-				}
-			}
-
-			main {
-				margin: auto;
-				padding: 0;
-				line-height: 1.6;
-
-				.hero {
-					background-image: url(../assets/bg.jpg);
-					background-size: cover;
-					background-repeat: no-repeat;
-					background-attachment: fixed;
-					background-position: center;
-					height: 100vh;
-					width: 100vw;
-					position: relative;
-
-					.bg-mobile {
-						position: absolute;
-						top: 0;
-
-						@media (min-width: 1024px) {
-							display: none;
-						}
-					}
-
-					.viewport-header {
-						animation: 10s ease-in 0s 1 fadeIn;
-						padding: 0.125rem;
-						display: flex;
-						align-items: center;
-						justify-content: center;
-						opacity: var(--headerOpacity);
-						transform: scale(var(--headerScale));
-						width: 100%;
-
-						.logo {
-							width: 100%;
-							max-width: 1116px;
-							height: auto;
-						}
-					}
-				}
-				.arrow-down {
-					animation: 10s ease-in 0s 1 fadeIn;
-				}
+			:root {
+				--headerScale: 1;
+				--shortHeight: var();
 			}
 		</style>
-		<script>
-			const video = document.getElementById("video");
-
-			document.addEventListener("DOMContentLoaded", function addAutoplay() {
-				if (window.innerWidth < 1024) {
-					video?.removeAttribute("autoplay");
-				}
-			});
-		</script>
-
-		<script type="text/javascript">
-			function configureAhoy() {
-				ahoy.configure({
-					visitsUrl: "https://usebasin.com/ahoy/visits",
-					eventsUrl: "https://usebasin.com/ahoy/events",
-					page: "023020682506" /* Use your form id here */,
-				});
-				ahoy.trackView();
-				ahoy.trackSubmits();
-			}
-		</script>
-		<script
-			src="https://cdn.jsdelivr.net/npm/ahoy.js@0.3.9/dist/ahoy.min.js"
-			async
-			defer
-			onload="configureAhoy()"
-		>
-		</script>
-	</main></Layout
->
+	</main>
+</Layout>
