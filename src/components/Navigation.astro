@@ -14,12 +14,12 @@ import icon from "../assets/icon.png";
 	</label>
 	<ul id="menu">
 		<li>
-			<a href="/">
+			<a href="/" class="block">
 				<Image
-					class="block lg:hidden! h-10 w-10"
+					class="block lg:hidden! h-24 w-24"
 					src={icon}
 					alt="Pixel Hill"
-				/><span class="hidden md:block">Home</span>
+				/><span class="hidden lg:block">Home</span>
 			</a>
 		</li>
 		<li><a href="/about">About</a></li>
@@ -33,7 +33,7 @@ import icon from "../assets/icon.png";
 		--bar-width: 40px;
 		--bar-height: 4px;
 		--hamburger-gap: 5px;
-		--foreground: var(--color-text-reverse);
+		--foreground: var(--color-text);
 		--background: transparent;
 		--hamburger-margin: 8px;
 		--animation-timing: 200ms ease-in-out;
@@ -129,6 +129,7 @@ import icon from "../assets/icon.png";
 				translate: 0;
 				list-style: none;
 				position: fixed;
+				z-index: 10;
 
 				li {
 					a {
@@ -153,6 +154,7 @@ import icon from "../assets/icon.png";
 			display: flex;
 			justify-content: center;
 			align-items: center;
+			width: 100%;
 			ul {
 				background: transparent;
 				position: static;

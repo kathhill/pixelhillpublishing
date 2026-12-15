@@ -12,10 +12,10 @@ import aaa from "../assets/available_at_amazon_en_vertical.png";
 	title="Coloring Books"
 	description="Explore our collection of coloring books designed to spark creativity and provide hours of entertainment."
 >
-	<main class="mx-48 text-center">
-		<section class="flex flex-col items-center justify-center mb-24">
+	<main class="mt-12 lg:mt-0 lg:mx-48 text-center flex-1">
+		<section class="flex flex-col items-center justify-center mb-24 relative">
 			<article class="flex flex-col justify-center items-center mb-16">
-				<h2 class="text-center text-text">Coloring Books</h2>
+				<h2 class="text-center text-text mb-4">Coloring Books</h2>
 				<p class="text-center px-16 mb-4!">
 					Our coloring books are designed to spark creativity and provide hours
 					of entertainment for children and adults alike.
@@ -27,20 +27,21 @@ import aaa from "../assets/available_at_amazon_en_vertical.png";
 					width={150}
 					densities={[1.5, 2]}
 				/>
-				<div class="flex gap-8 text-left mb-16 justify-center items-baseline">
-					<div class="flex flex-col">
+				<div
+					class="flex flex-col lg:flex-row gap-8 text-left mb-16 justify-center items-center lg:items-baseline"
+				>
+					<div class="flex flex-col justify-center items-center">
 						<Image
-							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							class="w-[350px] lg:w-[175px] self-start shrink-0 mx-auto shadow-xl/30 mb-8"
 							src={enchanted}
 							alt="Enchanted Coloring Book"
-							width={175}
 							densities={[1.5, 2]}
 						/>
 						<Button asin="B0F6DT5HV8" flex="col" showLockup={false} />
 					</div>
-					<div class="flex flex-col">
+					<div class="flex flex-col justify-center items-center">
 						<Image
-							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							class="w-[300px] lg:w-[150px] self-start shrink-0 mx-auto shadow-xl/30 mb-8"
 							src={mermaids}
 							alt="Mermaids Coloring Book"
 							width={150}
@@ -48,9 +49,9 @@ import aaa from "../assets/available_at_amazon_en_vertical.png";
 						/>
 						<Button asin="B0H6RKV1HK" flex="col" showLockup={false} />
 					</div>
-					<div class="flex flex-col">
+					<div class="flex flex-col justify-center items-center">
 						<Image
-							class="self-start shrink-0 mx-auto shadow-xl/30 mb-8"
+							class="w-[300px] lg:w-[150px] self-start shrink-0 mx-auto shadow-xl/30 mb-8"
 							src={cozy}
 							alt="Cozy Christmas Coloring Book"
 							width={150}

@@ -15,23 +15,22 @@ import Button from "../components/Button.astro";
 	title="Pixel Hill Publishing"
 	description="Independent publisher specializing in low and medium content books."
 >
-	<main class="mx-48 text-center">
+	<main class="mt-12 lg:mt-0 lg:mx-48 text-center">
 		<section
 			class="flex flex-col items-center justify-center mb-24 relative"
 			id="intro"
 		>
 			<article>
-				<h2 class="text-center text-text">New Releases</h2>
-				<div class="flex gap-8 text-left mb-16">
+				<h2 class="text-center text-text mb-12! lg:mb-4">New Releases</h2>
+				<div class="lg:flex gap-8 text-left mb-16">
 					<Image
-						class="self-start shrink-0 rotate-[-8deg] mx-auto shadow-xl/30 border border-black"
+						class="w-[300px] lg:w-[150px] self-start shrink-0 rotate-[-8deg] mx-auto shadow-xl/30 border border-black"
 						src={cozy}
 						alt="Cute & Cozy Christmas Countdown"
-						width={150}
 						densities={[1.5, 2]}
 					/>
-					<div class="flex flex-col gap-4">
-						<p class="mb-0!">
+					<div class="flex flex-col gap-4 items-center lg:items-stretch">
+						<p class="p-8 pb-0 lg:p-0 lg:px-0 mb-0!">
 							Unplug from the December rush with Cute & Cozy Christmas
 							Countdown. Designed with bold, thick lines and heartwarming
 							seasonal scenes, this screen-free daily tradition brings creative
@@ -40,9 +39,9 @@ import Button from "../components/Button.astro";
 						<Button href="https://www.amazon.com/dp/B0HT6MN73K" justify="end" />
 					</div>
 				</div>
-				<div class="flex text-left gap-8">
-					<div class="flex flex-col gap-4">
-						<p class="mb-0!">
+				<div class="flex flex-col-reverse lg:flex-row text-left gap-8">
+					<div class="flex flex-col gap-4 items-center lg:items-stretch">
+						<p class="p-8 pb-0 lg:p-0 lg:px-0 mb-0!">
 							Our latest Sudoku puzzle books, available in large print, are the
 							perfect way to challenge your mind and keep your brain sharp. Get
 							your copy today!
@@ -51,53 +50,53 @@ import Button from "../components/Button.astro";
 							href="https://www.amazon.com/dp/B0HRQQKHDH?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk"
 						/>
 					</div>
-					<Image
-						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
-						src={sudoku1}
-						alt="Sudoku Large Print Puzzle Book 2027 Volume 1"
-						width={100}
-						densities={[1.5, 2]}
-					/>
-					<Image
-						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
-						src={sudoku2}
-						alt="Sudoku Large Print Puzzle Book 2027 Volume 2"
-						width={100}
-						densities={[1.5, 2]}
-					/>
-					<Image
-						class="self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
-						src={sudoku3}
-						alt="Sudoku Large Print Puzzle Book 2027 Volume 3"
-						width={100}
-						densities={[1.5, 2]}
-					/>
+					<div
+						class="flex flex-col lg:flex-row gap-4 items-center lg:items-stretch"
+					>
+						<Image
+							class="w-[250px] lg:w-[100px] self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+							src={sudoku1}
+							alt="Sudoku Large Print Puzzle Book 2027 Volume 1"
+							densities={[1.5, 2]}
+						/>
+						<Image
+							class="w-[250px] lg:w-[100px] self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+							src={sudoku2}
+							alt="Sudoku Large Print Puzzle Book 2027 Volume 2"
+							densities={[1.5, 2]}
+						/>
+						<Image
+							class="w-[250px] lg:w-[100px] self-start shrink-0 rotate-[8deg] mx-auto shadow-xl/30"
+							src={sudoku3}
+							alt="Sudoku Large Print Puzzle Book 2027 Volume 3"
+							densities={[1.5, 2]}
+						/>
+					</div>
 				</div>
 			</article>
 		</section>
 		<section class="flex flex-col items-center justify-center mb-24">
 			<article>
-				<h2 class="text-center text-text">Coming in January 2027</h2>
-				<div class="flex gap-8 text-left mb-16">
+				<h2 class="text-center text-text mb-12! lg:mb-4">
+					Coming in January 2027
+				</h2>
+				<div class="flex flex-col lg:flex-row gap-8 text-left mb-16">
 					<Image
-						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						class="w-[300px] lg:w-[150px] self-start shrink-0 mx-auto shadow-xl/30 border border-black"
 						src={wordsearch}
 						alt="Jumbo Word Search for Seniors"
-						width={150}
 						densities={[1.5, 2]}
 					/>
 					<Image
-						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						class="w-[300px] lg:w-[150px] self-start shrink-0 mx-auto shadow-xl/30 border border-black"
 						src={cryptograms}
 						alt="Cryptogram Puzzles for Seniors"
-						width={150}
 						densities={[1.5, 2]}
 					/>
 					<Image
-						class="self-start shrink-0 mx-auto shadow-xl/30 border border-black"
+						class="w-[250px] lg:w-[100px] self-start shrink-0 mx-auto shadow-xl/30 border border-black"
 						src={goodearth}
 						alt="The Good Earth (Illustrated)"
-						width={100}
 						densities={[1.5, 2]}
 					/>
 				</div>
